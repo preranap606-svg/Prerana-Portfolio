@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Prerana P — Full Stack PHP Developer</title>
-  <meta name="description" content="Prerana P, Full Stack PHP Developer in Bangalore. PHP, MySQL, JavaScript and Bootstrap web applications.">
+  <meta name="description" content="Prerana P, Full Stack PHP Developer in Bangalore. PHP, MySQL, JavaScript, Bootstrap and WordPress web applications for CMTI and BEL.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -22,8 +22,8 @@
     :focus-visible{outline:3px solid var(--coral);outline-offset:3px;}
 
     /* Nav */
-    .nav-wrap{background:rgba(243,241,255,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
-    .brand{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:1.3rem;text-decoration:none;}
+    .nav-wrap{background:rgba(243,241,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+    .brand{font-weight:800;font-size:1.3rem;text-decoration:none;}
     .brand b{color:var(--coral);}
     .nav-link{color:var(--muted);font-weight:700;}
     .nav-link:hover{color:var(--ink);}
@@ -36,7 +36,7 @@
     .hero{padding:4.5rem 0 3rem;}
     .hero h1{font-weight:800;font-size:clamp(2.8rem,7vw,5.4rem);margin-bottom:1.4rem;}
     .mark{background:linear-gradient(transparent 58%,var(--lime) 58% 92%,transparent 92%);padding:0 .12em;}
-    .hero p.lead{max-width:33rem;color:var(--muted);}
+    .hero p.lead{max-width:34rem;color:var(--muted);}
     .meta{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 2rem;}
     .meta span{background:var(--white);border:2px solid var(--ink);border-radius:999px;padding:.15rem .9rem;font-weight:700;font-size:.9rem;}
     .meta i{color:var(--coral);}
@@ -44,22 +44,26 @@
     .stage .blob{position:absolute;inset:2rem 0 0 2.2rem;background:var(--coral);border:2px solid var(--ink);border-radius:2rem;transform:rotate(4deg);}
     .stage .frame{position:relative;border:2px solid var(--ink);border-radius:2rem;overflow:hidden;background:var(--lilac);aspect-ratio:4/5;}
     .stage img{width:100%;height:100%;object-fit:cover;display:block;}
-    .code-card{position:absolute;left:-1.4rem;bottom:0;background:var(--ink);color:#EDE9FF;border-radius:1rem;padding:.85rem 1.1rem;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.82rem;line-height:1.55;box-shadow:6px 6px 0 var(--lime);max-width:92%;}
-    .code-card .k{color:#FF8A73;} .code-card .s{color:var(--lime);}
     .hero-in{animation:up .8s ease-out both;}
     @keyframes up{from{opacity:0;transform:translateY(22px);}to{opacity:1;transform:none;}}
 
     /* Section heads */
     section.block{padding:4.5rem 0 .5rem;}
     .kicker{display:inline-block;background:var(--lime);border:2px solid var(--ink);border-radius:999px;padding:.05rem .9rem;font-weight:700;font-size:.9rem;margin-bottom:.9rem;}
-    .h-sec{font-weight:800;font-size:clamp(2rem,4.5vw,3.2rem);margin-bottom:2rem;max-width:30rem;}
+    .h-sec{font-weight:800;font-size:clamp(2rem,4.5vw,3.2rem);margin-bottom:2rem;max-width:32rem;}
 
     /* What I do */
     .svc{background:var(--white);border:2px solid var(--ink);border-radius:1.4rem;padding:1.6rem;height:100%;transition:transform .2s;}
     .svc:hover{transform:rotate(-1deg) translateY(-4px);}
     .svc .ic{width:52px;height:52px;border-radius:1rem;display:grid;place-items:center;font-size:1.5rem;border:2px solid var(--ink);margin-bottom:1rem;}
-    .svc h3{font-size:1.25rem;font-weight:800;}
+    .svc h3{font-size:1.2rem;font-weight:800;}
     .svc p{color:var(--muted);margin:0;}
+
+    /* Skills */
+    .skill{background:var(--white);border:2px solid var(--ink);border-radius:1.3rem;padding:1.4rem;height:100%;}
+    .skill h3{font-size:1.1rem;font-weight:800;display:flex;align-items:center;gap:.6rem;margin-bottom:.8rem;}
+    .skill h3 i{width:36px;height:36px;border:2px solid var(--ink);border-radius:.7rem;display:grid;place-items:center;font-size:1rem;}
+    .tag{display:inline-block;font-size:.86rem;font-weight:600;background:var(--bg);border:2px solid var(--ink);border-radius:999px;padding:0 .75rem;margin:.18rem .1rem;}
 
     /* Work rows */
     .work{background:var(--white);border:2px solid var(--ink);border-radius:1.6rem;overflow:hidden;margin-bottom:1.6rem;box-shadow:8px 8px 0 var(--ink);}
@@ -72,10 +76,13 @@
     .browser .ln.w1{width:60%;background:var(--ink);} .browser .ln.w2{width:90%;} .browser .ln.w3{width:75%;}
     .browser .btnx{width:34%;height:14px;border-radius:7px;background:var(--coral);margin-top:.7rem;}
     .work .info{padding:2rem;}
-    .work h3{font-size:1.6rem;font-weight:800;}
+    .work h3{font-size:1.5rem;font-weight:800;}
+    .work p{color:var(--muted);}
     .badge-s{display:inline-block;font-weight:700;font-size:.8rem;border:2px solid var(--ink);border-radius:999px;padding:0 .7rem;margin-bottom:.8rem;}
     .badge-s.live{background:var(--lime);} .badge-s.test{background:var(--lilac);}
     .tech span{display:inline-block;font-size:.82rem;font-weight:700;border:2px solid var(--ink);border-radius:.5rem;padding:0 .55rem;margin:.15rem .1rem 0 0;background:var(--bg);}
+    .visit{display:inline-block;margin-top:.9rem;font-weight:800;text-decoration:none;border-bottom:3px solid var(--coral);}
+    .visit:hover{background:var(--lime);}
     .c1{background:var(--lilac);} .c2{background:#FFD9CF;} .c3{background:var(--lime);} .c4{background:#BFE9FF;} .c5{background:#FFE9A8;}
 
     /* Resume */
@@ -87,7 +94,7 @@
     .entry .when{display:inline-block;background:var(--lime);border:2px solid var(--ink);border-radius:999px;font-size:.8rem;font-weight:700;padding:0 .7rem;margin:.5rem 0;}
     .entry ul{padding-left:1.1rem;margin:.4rem 0 0;}
     .entry li{margin-bottom:.25rem;}
-    .score{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;color:var(--coral);}
+    .score{font-weight:800;color:var(--coral);}
 
     /* Training */
     .band{background:var(--ink);color:#fff;border-radius:1.6rem;padding:2rem;}
@@ -117,6 +124,7 @@
     <div class="collapse navbar-collapse" id="navMenu">
       <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
         <li class="nav-item"><a class="nav-link" href="#services">What I do</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
         <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
         <li class="nav-item"><a class="nav-link" href="#resume">Resume</a></li>
         <li class="nav-item"><a class="btn btn-coral ms-lg-2 py-1" href="#contact">Hire me</a></li>
@@ -130,7 +138,7 @@
     <div class="row align-items-center g-5">
       <div class="col-lg-7 hero-in">
         <h1>I turn ideas into <span class="mark">working PHP</span> web apps.</h1>
-        <p class="lead">Hi, I’m Prerana P. I build efficient, scalable web applications for government and industry teams, with clean code and a smooth experience for the people who use them.</p>
+        <p class="lead">Hi, I’m Prerana P, a driven and highly motivated PHP engineer. I create efficient, scalable PHP solutions with high-quality code and a great user experience, and I’m looking for a collaborative team where I can contribute and drive innovation.</p>
         <div class="meta">
           <span><i class="bi bi-geo-alt-fill"></i> Bangalore 560058</span>
           <span><i class="bi bi-briefcase-fill"></i> CMTI, Project Assistant – II</span>
@@ -145,7 +153,6 @@
         <div class="stage">
           <div class="blob"></div>
           <div class="frame"><img src="./assets/images/p2.png" alt="Portrait of Prerana"></div>
-          <div class="code-card"><span class="k">$dev</span> = <span class="k">new</span> Developer();<br>$dev-&gt;stack(<span class="s">'PHP, MySQL'</span>);</div>
         </div>
       </div>
     </div>
@@ -160,54 +167,87 @@
     <div class="row g-4">
       <div class="col-md-6 col-lg-3"><div class="svc">
         <div class="ic c1"><i class="bi bi-window-stack"></i></div>
-        <h3>Web applications</h3><p>PHP, HTML, JavaScript and Bootstrap pages that work on any screen.</p>
+        <h3>Web applications</h3><p>PHP, HTML, JavaScript and Bootstrap sites that work on any screen.</p>
       </div></div>
       <div class="col-md-6 col-lg-3"><div class="svc">
         <div class="ic c2"><i class="bi bi-database"></i></div>
-        <h3>MySQL databases</h3><p>Data storage for forms, records, donations and fund management.</p>
+        <h3>MySQL databases</h3><p>Database design, SQL queries, stored procedures and CRUD operations.</p>
       </div></div>
       <div class="col-md-6 col-lg-3"><div class="svc">
         <div class="ic c3"><i class="bi bi-bug"></i></div>
-        <h3>Testing and fixes</h3><p>Bug fixing and functionality improvements during testing stages.</p>
+        <h3>Testing and fixes</h3><p>Black box testing, debugging and bug fixing to keep apps running smoothly.</p>
       </div></div>
       <div class="col-md-6 col-lg-3"><div class="svc">
-        <div class="ic c4"><i class="bi bi-arrow-repeat"></i></div>
-        <h3>Live site upkeep</h3><p>Ongoing maintenance and feature updates on running projects.</p>
+        <div class="ic c4"><i class="bi bi-shield-check"></i></div>
+        <h3>Secure forms</h3><p>Input validation, SQL injection prevention, authentication and authorization.</p>
+      </div></div>
+    </div>
+  </section>
+
+  <section class="block" id="skills">
+    <span class="kicker">Technical skills</span>
+    <h2 class="h-sec">The tools I use to build and ship.</h2>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4"><div class="skill">
+        <h3><i class="bi bi-server c1"></i> Backend</h3>
+        <span class="tag">PHP scripting</span><span class="tag">Python programming</span><span class="tag">Django framework</span><span class="tag">Java (basics)</span>
+      </div></div>
+      <div class="col-md-6 col-lg-4"><div class="skill">
+        <h3><i class="bi bi-window c2"></i> Frontend</h3>
+        <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">Tailwind CSS</span><span class="tag">Bootstrap</span>
+      </div></div>
+      <div class="col-md-6 col-lg-4"><div class="skill">
+        <h3><i class="bi bi-database c3"></i> Database management</h3>
+        <span class="tag">MySQL</span><span class="tag">SQL queries</span><span class="tag">Database design</span><span class="tag">Stored procedures</span><span class="tag">CRUD operations</span><span class="tag">Database connectivity</span>
+      </div></div>
+      <div class="col-md-6 col-lg-4"><div class="skill">
+        <h3><i class="bi bi-shield-lock c4"></i> Web security</h3>
+        <span class="tag">Input validation</span><span class="tag">SQL injection prevention</span><span class="tag">Secure form handling</span><span class="tag">Authentication and authorization</span>
+      </div></div>
+      <div class="col-md-6 col-lg-4"><div class="skill">
+        <h3><i class="bi bi-check2-square c5"></i> Testing and debugging</h3>
+        <span class="tag">Black box testing</span><span class="tag">PHPUnit</span><span class="tag">Debugging and troubleshooting</span><span class="tag">Application testing</span>
+      </div></div>
+      <div class="col-md-6 col-lg-4"><div class="skill">
+        <h3><i class="bi bi-tools c1"></i> Tools, CMS and hosting</h3>
+        <span class="tag">WordPress</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">XAMPP</span><span class="tag">Apache</span><span class="tag">cPanel</span><span class="tag">Canva</span><span class="tag">Adobe Photoshop</span>
       </div></div>
     </div>
   </section>
 
   <section class="block" id="work">
     <span class="kicker">Selected work</span>
-    <h2 class="h-sec">Five projects, three of them live.</h2>
+    <h2 class="h-sec">Five projects, four of them live.</h2>
 
     <article class="work"><div class="row g-0">
       <div class="col-md-5"><div class="shot c1"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w1"></div><div class="ln w2"></div><div class="ln w3"></div><div class="btnx"></div></div></div></div></div>
       <div class="col-md-7"><div class="info">
-        <span class="badge-s test">In testing</span>
-        <h3>PTP (PT Provider) — Metrology</h3>
-        <p>Testing and bug fixes to improve functionality and user experience for the Metrology department at CMTI.</p>
+        <span class="badge-s live">Live</span>
+        <h3>PTP (Proficiency Testing Provider)</h3>
+        <p>Built and launched the PTP application for the Metrology Department at CMTI. I find and fix bugs, resolve functionality issues, and improve usability, with testing and debugging to keep performance smooth.</p>
         <div class="tech"><span>PHP</span><span>HTML</span><span>MySQL</span><span>Bootstrap</span><span>JavaScript</span></div>
+        <a class="visit" href="https://ptp.cmti.res.in" target="_blank" rel="noopener">Visit live site <i class="bi bi-arrow-up-right"></i></a>
       </div></div>
     </div></article>
 
     <article class="work"><div class="row g-0 flex-md-row-reverse">
-      <div class="col-md-5"><div class="shot c2"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w1"></div><div class="ln w3"></div><div class="ln w2"></div><div class="btnx"></div></div></div></div></div>
+      <div class="col-md-5"><div class="shot c3"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w1"></div><div class="ln w2"></div><div class="ln w2"></div><div class="btnx"></div></div></div></div></div>
       <div class="col-md-7"><div class="info">
-        <span class="badge-s test">In testing</span>
-        <h3>AEAMT Training Website</h3>
-        <p>A training website currently in its testing phase.</p>
-        <div class="tech"><span>PHP</span><span>HTML</span><span>MySQL</span><span>Bootstrap</span><span>JavaScript</span></div>
+        <span class="badge-s live">Live</span>
+        <h3>Drishti (Design, Research and Innovation Platform)</h3>
+        <p>A CMTI initiative connecting industries, students and innovators. I maintain and enhance the site, develop associated sites (AEDP, Finishing School and DIC), add new features, fix bugs, and improve user experience and performance.</p>
+        <div class="tech"><span>PHP</span><span>WordPress</span><span>MySQL</span><span>JavaScript</span><span>HTML</span></div>
+        <a class="visit" href="https://drishti.cmti.res.in/" target="_blank" rel="noopener">Visit live site <i class="bi bi-arrow-up-right"></i></a>
       </div></div>
     </div></article>
 
     <article class="work"><div class="row g-0">
-      <div class="col-md-5"><div class="shot c3"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w1"></div><div class="ln w2"></div><div class="ln w2"></div><div class="btnx"></div></div></div></div></div>
+      <div class="col-md-5"><div class="shot c2"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w1"></div><div class="ln w3"></div><div class="ln w2"></div><div class="btnx"></div></div></div></div></div>
       <div class="col-md-7"><div class="info">
-        <span class="badge-s live">Live</span>
-        <h3>Drishti Website</h3>
-        <p>Ongoing maintenance and feature updates on a live site.</p>
-        <div class="tech"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div>
+        <span class="badge-s test">In testing</span>
+        <h3>AEAMT Training Website</h3>
+        <p>A website for the Academy of Excellence for Advanced Manufacturing Technology, a CMTI initiative to develop industry-ready engineers. It provides information on training programmes, postgraduate courses, technical training and industry-oriented learning.</p>
+        <div class="tech"><span>PHP</span><span>WordPress</span><span>HTML</span><span>JavaScript</span></div>
       </div></div>
     </div></article>
 
@@ -216,7 +256,7 @@
       <div class="col-md-7"><div class="info">
         <span class="badge-s live">Live</span>
         <h3>ECchawani</h3>
-        <p>A live project developed during my BEL apprenticeship.</p>
+        <p>A live project developed during my one-year apprenticeship in the Software SBU at BEL.</p>
         <div class="tech"><span>PHP</span><span>HTML</span><span>MySQL</span><span>WordPress</span><span>JavaScript</span></div>
       </div></div>
     </div></article>
@@ -226,7 +266,7 @@
       <div class="col-md-7"><div class="info">
         <span class="badge-s live">Live</span>
         <h3>Armed Force Flag Day Fund</h3>
-        <p>A live project supporting donations and fund management.</p>
+        <p>A live project from my BEL apprenticeship, supporting donations and fund management.</p>
         <div class="tech"><span>PHP</span><span>HTML</span><span>MySQL</span><span>WordPress</span><span>JavaScript</span></div>
       </div></div>
     </div></article>
@@ -243,10 +283,10 @@
           <div class="sub">CMTI (Central Manufacturing Technology Institute)</div>
           <span class="when">June 2023 – Present</span>
           <ul>
-            <li>Working on PTP (PT-Provider) for the Metrology department: bug fixing and functionality improvements during testing.</li>
-            <li>AEAMT Training Website (testing stage).</li>
-            <li>Worked on the Drishti Website (live project).</li>
-            <li>Tech stack: HTML, PHP, JavaScript, Bootstrap, MySQL.</li>
+            <li>PTP (Proficiency Testing Provider), Metrology Department: developed and launched the live application; fix bugs, resolve functionality issues and improve usability.</li>
+            <li>AEAMT training website (in testing): building the site for training programmes, postgraduate courses and technical training.</li>
+            <li>Drishti website (live): maintain and enhance the site, build associated sites (AEDP, Finishing School, DIC), add features, and fix bugs.</li>
+            <li>Team member on all three projects, using HTML, PHP, WordPress and JavaScript, plus black box software testing.</li>
           </ul>
         </div>
         <div class="entry">
@@ -254,9 +294,9 @@
           <div class="sub">BEL (Bharat Electronics Limited)</div>
           <span class="when">Jan 2022 – June 2023</span>
           <ul>
-            <li>Worked on ECchawani (live project).</li>
-            <li>Worked on Armed Force Flag Day Fund (live project).</li>
-            <li>Completed 2 months of advanced training at BEL (Electronics &amp; Testing).</li>
+            <li>Worked on ECchawani and Armed Force Flag Day Fund (both live projects).</li>
+            <li>Completed 2 months of advanced training at BEL.</li>
+            <li>Tested logic cards and interface cards in Smf software for VVPAT / EVM (Electronic Voting Machine) machines.</li>
           </ul>
         </div>
       </div>
@@ -273,14 +313,14 @@
     <div class="band">
       <div class="row g-4 align-items-center">
         <div class="col-md-6">
-          <span class="kicker text-dark">Learning now</span>
+          <span class="kicker text-dark">Professional development</span>
           <h3>Python Full Stack Development</h3>
-          <p class="mb-0">Currently in training at <strong>PySpiders</strong>. Ongoing.</p>
+          <p class="mb-0">Undergoing training at <strong>PySpiders</strong>.</p>
         </div>
         <div class="col-md-6">
-          <span class="kicker text-dark">Certificate</span>
+          <span class="kicker text-dark">Certification</span>
           <h3>One-year Apprenticeship Certification</h3>
-          <p>BEL Apprenticeship.</p>
+          <p>Completed a one-year apprenticeship at BEL and received a certification.</p>
           <a href="assets/certificate/Apprentice_Certificate.pdf" target="_blank" class="btn btn-line btn-sm"><i class="bi bi-eye me-1"></i> View certificate</a>
         </div>
       </div>
@@ -295,8 +335,8 @@
           <div class="mt-4">
             <a href="mailto:preranap606@gmail.com"><i class="bi bi-envelope"></i> preranap606@gmail.com</a>
             <a href="tel:+919538085477"><i class="bi bi-telephone"></i> 9538085477</a>
-            <a href="https://www.linkedin.com/in/prerana-p-22b441282/" target="_blank"><i class="bi bi-linkedin"></i> LinkedIn</a>
-            <a href="https://github.com/preranap606-svg" target="_blank"><i class="bi bi-github"></i> GitHub</a>
+            <a href="https://www.linkedin.com/in/prerana-p-22b441282/" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> LinkedIn</a>
+            <a href="https://github.com/preranap606-svg" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
           </div>
         </div>
         <div class="col-lg-6">
